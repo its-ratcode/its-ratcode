@@ -1,11 +1,10 @@
 <!---
   AUTHOR     : @ME
   CREATED_AT : 2025-02-15
-  UPDATED_AT : 
+  UPDATED_AT : 2026-11-27
 --->
 
 <!-- BEGIN -->
-
 
 <!-- INCLUDE:header -->
 
@@ -15,10 +14,7 @@
 
 <!-- INCLUDE:achievements -->
 
-<!-- INCLUDE:projects -->
-
 <!-- INCLUDE:footer -->
-
 
 <!-- END -->
 

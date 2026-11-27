@@ -19,7 +19,7 @@ template = template.replace(/<!-- INCLUDE:(\w+) -->/g, (match, name) => {
     if (fs.existsSync(file)) {
         const content = fs.readFileSync(file, 'utf-8');
         if (content.includes('<!-- STATUS:ready -->')) {
-            const pattern = new RegExp(`<!-- DEFINE_SECTION:\s*${name}\s* -->([\s\S]*?)<!-- END_SECTION:\s*${name}\s* -->`, 'm');
+            const pattern = new RegExp(`<!-- DEFINE_SECTION:\\s*${name}\\s* -->([\\s\\S]*?)<!-- END_SECTION:\\s*${name}\\s* -->`, 'm');
             const match = content.match(pattern);
             messages.push({
                 type: 'success',
